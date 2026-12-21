@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>[BORBÉLYSZALON NEVE] | Hajvágás, Fade és Szakállformázás</title>
+<meta name="description" content="Professzionális hajvágás, tiszta fade-ek és szakállformázás. Nézd meg a szolgáltatásokat és a nyitvatartást, és kérj időpontot.">
+<meta name="claude:search" content="Sablon weboldal helyi borbélyszalonnak, sötétlila témával. Szekciók: kezdőlap, rólunk, szolgáltatások árhelyőrzőkkel, fotógaléria-helyőrzők, időpontkérő űrlap, nyitvatartás, kapcsolati adatok és az alapító bemutatása. A szalon neve, a fotók, árak, nyitvatartás, e-mail, telefonszám és cím helyőrzők, amiket ki kell tölteni.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#home">[BORBÉLYSZALON NEVE]</a>
+    <nav aria-label="Főmenü">
+      <button id="burger" aria-expanded="false" aria-controls="menu" aria-label="Menü megnyitása">&#9776;</button>
+      <ul id="menu">
+        <li><a href="#home">Kezdőlap</a></li>
+        <li><a href="#about">Rólunk</a></li>
+        <li><a href="#services">Szolgáltatások</a></li>
+        <li><a href="#gallery">Galéria</a></li>
+        <li><a href="#contact">Kapcsolat</a></li>
+        <li><a href="#times">Nyitvatartás</a></li>
+        <li><a class="btn" href="#book">Időpontfoglalás</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- HOME -->
+<section class="hero" id="home">
+  <div class="wrap grid">
+    <div>
+      <h1>Nézz ki jól <em>Érezd jól magad</em></h1>
+      <p>Professzionális hajvágás, tiszta fade-ek és szakállformázás. Gyere be, és kapd meg a kívánt megjelenést.</p>
+      <div class="btns">
+        <a class="btn" href="#book">Időpontot foglalok</a>
+        <a class="btn out" href="#services">Szolgáltatások</a>
+      </div>
+    </div>
+    <div class="ph" id="heroImg"><span>[IDE KERÜL A BORBÉLYSZALON KÉPE]</span></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="alt" id="about">
+  <div class="wrap two">
+    <div class="ph" id="aboutImg"><span>[IDE KERÜL A SZALON VAGY A BORBÉLY FOTÓJA]</span></div>
+    <div>
+      <h2>Rólunk</h2>
+      <p>Helyi borbélyszalon vagyunk, ahol férfiaknak és fiúknak kínálunk hajvágást, fade-et és szakállformázást. Akár klasszikus vágást szeretnél, akár valami élesebbet, együtt dolgozunk azon, hogy megkapd az elképzelt megjelenést.</p>
+      <p>Barátságos, kötetlen látogatásra számíthatsz: először meghallgatunk, nem sietünk, és azokkal a részletekkel zárunk, amelyektől a frizura igazán jól mutat.</p>
+      <p>Fontos számunkra a jó kiszolgálás és a minőségi hajvágás, mert egy remek frizurát minden nap viselsz. Azt szeretnénk, hogy jól nézz ki, és magabiztosan távozz.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <h2>Szolgáltatások és árak</h2>
+    <p class="lead">Az alábbi árak és időtartamok helyőrzők. Szerkeszd őket közvetlenül az oldal kódjában.</p>
+    <div class="cards">
+      <article class="card"><h3>Klasszikus hajvágás</h3><p>Tiszta, hagyományos vágás, rád szabva.</p><div class="meta"><span class="price">[ÁR]</span><span class="dur">kb. 30 perc</span></div></article>
+      <article class="card"><h3>Skin fade</h3><p>Sima átmenet egészen a bőrig, éles vonalakkal.</p><div class="meta"><span class="price">[ÁR]</span><span class="dur">kb. 45 perc</span></div></article>
+      <article class="card"><h3>Szakállvágás</h3><p>Az arcformádhoz igazítva formázzuk és rendezzük.</p><div class="meta"><span class="price">[ÁR]</span><span class="dur">kb. 20 perc</span></div></article>
+      <article class="card"><h3>Hajvágás + szakáll</h3><p>Teljes hajvágás szakállvágással együtt.</p><div class="meta"><span class="price">[ÁR]</span><span class="dur">kb. 60 perc</span></div></article>
+      <article class="card"><h3>Gyerek hajvágás</h3><p>Ápolt, kényelmes vágás a fiatalabb vendégeknek.</p><div class="meta"><span class="price">[ÁR]</span><span class="dur">kb. 30 perc</span></div></article>
+      <article class="card"><h3>Hajformázás</h3><p>Formázás különleges alkalomra vagy mindennapi megjelenéshez.</p><div class="meta"><span class="price">[ÁR]</span><span class="dur">kb. 20 perc</span></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="alt" id="gallery">
+  <div class="wrap">
+    <h2>Galéria</h2>
+    <p class="lead">Ide kerülnek a saját fotóid. Add meg az egyes képek linkjét az oldal alján található beállítások gallery listájában.</p>
+    <div class="gal" id="gal"></div>
+  </div>
+</section>
+
+<!-- contact -->
+<section id="contact">
+  <div class="wrap">
+    <h2>Időpontfoglalás</h2>
+    <p class="lead">Küldd el a kérésedet. Állizsd be a neked tetsző időpontot.</p>
+    <div class="form" id="form" novalidate>
+      <label for="name">Teljes név</label>
+      <input id="name" autocomplete="name" required>
+      <p class="err" id="e-name"></p>
+
+      <label id="l-how">Hogyan keressünk vissza?</label>
+      <div class="choose" role="radiogroup" aria-labelledby="l-how">
+        <input type="radio" name="how" id="how-phone" value="phone" checked>
+        <label class="pill" for="how-phone">Telefonon</label>
+        <input type="radio" name="how" id="how-email" value="email">
+        <label class="pill" for="how-email">E-mailben</label>
+      </div>
+
+      <label for="phone" id="l-contact">Telefonszám</label>
+      <input id="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+      <p class="err" id="e-phone"></p>
+
+      <label for="service">Szolgáltatás</label>
+      <select id="service" required>
+        <option value="">Válassz szolgáltatást</option>
+        <option>Klasszikus hajvágás</option><option>Skin fade</option><option>Szakállvágás</option>
+        <option>Hajvágás + szakáll</option><option>Gyerek hajvágás</option><option>Hajformázás</option>
+      </select>
+      <p class="err" id="e-service"></p>
+
+      <div class="row2">
+        <div>
+          <label for="date">Dátum</label>
+          <input id="date" type="date" required>
+          <p class="err" id="e-date"></p>
+        </div>
+        <div>
+          <label>Időpont <small>(forgasd a számkereket)</small></label>
+          <div class="lock" id="lock">
+            <div class="wheelbox" id="wh-h"></div>
+            <span class="colon" aria-hidden="true">:</span>
+            <div class="wheelbox" id="wh-m"></div>
+          </div>
+          <input type="hidden" id="time">
+          <p class="err" id="e-time"></p>
+        </div>
+      </div>
+
+      <label for="notes">További megjegyzések <small>(nem kötelező)</small></label>
+      <textarea id="notes"></textarea>
+
+      <button class="btn" id="submit" type="button" style="margin-top:18px">Időpontkérés elküldése</button>
+      <div id="msg" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="alt" id="times">
+  <div class="wrap two" style="align-items:start">
+    <div>
+      <h2>Nyitvatartás</h2>
+      <p class="lead" style="margin-bottom:18px">A nyitvatartás helyőrző, amíg meg nem adod a beállításokban.</p>
+      <table class="hours" id="hours"></table>
+    </div>
+    <div class="info">
+      <h2>Kapcsolat</h2>
+      <p><b>E-mail</b><span id="t-email">[IDE KERÜL AZ E-MAIL CÍM]</span></p>
+      <p><b>Telefon</b><span id="t-phone">[IDE KERÜL A TELEFONSZÁM]</span></p>
+      <p><b>Cím</b><span id="t-address">52 Strada Primăverii, Sângeorgiu de Pădure, Mures</span></p>
+      <div class="acts">
+        <a class="btn off" id="a-call" href="#contact">Hívás</a>
+        <a class="btn off" id="a-email" href="#contact">E-mail</a>
+        <a class="btn off" id="a-dir" href="#contact">Útvonal</a>
+      </div>
+      <ul class="soc" id="soc"></ul>
+    </div>
+  </div>
+  <div class="wrap"><div class="ph map" id="map"><span>[GOOGLE TÉRKÉP HELYE]</span></div></div>
+</section>
+
+<!-- FOUNDER -->
+<section id="founder">
+  <div class="wrap two">
+    <div class="ph" id="founderImg"><span>[IDE KERÜL AZ ALAPÍTÓ FOTÓJA]</span></div>
+    <div>
+      <h2>Az alapító</h2>
+      <h3 id="t-founder" style="color:var(--accent);margin:4px 0 14px">[ALAPÍTÓ NEVE]</h3>
+      <p id="t-bio">[IDE KERÜL AZ ALAPÍTÓ BEMUTATKOZÁSA: ki ő, hány éve dolgozik borbélyként, és miért nyitotta meg a szalont.]</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><h3>[BORBÉLYSZALON NEVE / LOGÓ]</h3><p style="color:var(--muted)">Professzionális hajvágás, tiszta fade-ek és szakállformázás.</p></div>
+      <div><h3>Oldalak</h3><ul>
+        <li><a href="#home">Kezdőlap</a>
+        </li><li><a href="#about">Rólunk</a>
+        </li><li><a href="#services">Szolgáltatások</a></li>
+        <li><a href="#gallery">Galéria</a></li>
+        <li><a href="#book">Időpontfoglalás</a></li>
+        <li><a href="#times">Nyitvatartás</a></li>
+        <li><a href="#contact">Kapcsolat</a></li></ul></div>
+      <div><h3>Kapcsolat</h3><ul>
+        <li class="f-email">[IDE KERÜL AZ E-MAIL CÍM]</li><li class="f-phone">[IDE KERÜL A TELEFONSZÁM]</li><li class="f-address">[IDE KERÜL A CÍM]</li></ul>
+        <ul class="soc" id="soc2" style="margin-top:12px"></ul></div>
+    </div>
+    <div class="copy">&copy; <span id="yr">2026</span> [BORBÉLYSZALON NEVE]. Minden jog fenntartva.</div>
+  </div>
+</footer>
+
+<div class="modal" id="modal" hidden>
+  <div class="mbox" role="dialog" aria-modal="true" aria-labelledby="m-title">
+    <button type="button" class="mclose" id="m-close" aria-label="Bezárás">&times;</button>
+    <h3 id="m-title"></h3>
+    <button type="button" class="num" id="m-num" title="Kattints a másoláshoz"></button>
+    <div class="mrow">
+      <button type="button" class="btn" id="m-copy">Másolás</button>
+      <a class="btn out" id="m-open" href="#" hidden>Megnyitás</a>
+    </div>
+    <p class="mnote" id="m-note" role="status" aria-live="polite"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
