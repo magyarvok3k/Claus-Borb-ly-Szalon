@@ -1,7 +1,7 @@
 /* ============ BEÁLLÍTÁSOK: szerkeszd ezt a blokkot, és kész is vagy ============ */
 var SETTINGS = {
   shopName: "Claus Borbély Szalon",   // a szalon neve. Hagyd "" értéken, ha a helyőrző maradjon.
-  email: "",                    // pl. "hello@szalonod.hu"
+  email: "venciboss007@gmail.com",                    // pl. "hello@szalonod.hu"
   phone: "",                    // pl. "+36 30 123 4567"
   address: "52 Strada Primăverii, Sângeorgiu de Pădure, Mureş",                  // pl. "Fő utca 12., Budapest"
   heroImage: "",                // a főoldali fotó linkje
